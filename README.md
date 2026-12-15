@@ -1,3 +1,2 @@
 # Manish Studio AI
-Android video editor (InShot-style). v0.1: pick video, preview, trim, export MP4.
-APK is built automatically by GitHub Actions (Actions tab -> latest run -> Artifacts).
+Android video editor. v0.2: multi-clip timeline, split, trim, speed, filters, adjust, text, music, canvas, undo/redo, export 720p/1080p.
